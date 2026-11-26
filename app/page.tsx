@@ -24,7 +24,7 @@ const projects: Project[] = [
     category: "AI & Machine Learning",
     status: "Final-year capstone · In progress",
     description:
-      "An AI-based welfare management system being developed in collaboration with Kenya Airways to digitise employee welfare information, streamline HR workflows, and support personalised welfare recommendations.",
+      "An AI-based welfare management system being developed in collaboration with Kenya Airways to digitise employee welfare information, streamline HR workflows, and support personalised welfare recommendations using K-Means clustering and a locally hosted Large Language Model (LLM).",
     stack: [
       "Next.js",
       "Node.js",
@@ -32,14 +32,15 @@ const projects: Project[] = [
       "Python",
       "scikit-learn",
       "K-means",
+      "Ollama (Local LLM)"
     ],
     featured: true,
     githubUrl:
       "https://github.com/WendyOmollo87/Employee-Welfare-Recommendation-System",
     achievements: [
-      "Developing a welfare management system using Next.js, Node.js and PostgreSQL to digitise employee welfare information and streamline HR workflows.",
-      "Implementing K-means clustering with Python and scikit-learn to group employees by welfare needs and support more targeted assistance.",
-      "Applying the Elbow Method and Silhouette Score to evaluate clustering quality, supporting more reliable employee segmentation and data-driven welfare decisions.",
+      "Developed a full-stack welfare management system using Next.js (frontend), ASP.NET Core (backend), and PostgreSQL, enabling employees to report life events, manage dependents, and receive tailored welfare recommendations while streamlining HR enrollment and benefit assignment workflows.",
+      "Implemented K-Means clustering in Python to segment employees into four welfare profiles, using the Elbow Method and Silhouette Score to ensure reliable, interpretable segmentation and replacing generic benefits with data-driven personalized care supporting more targeted assistance.",
+      "Integrated a locally hosted LLM through Ollama to generate strategic HR reports and answer natural-language questions about the welfare data to support data driven decision-making while protecting the organisation's privacy.",
     ],
   },
   {
@@ -303,12 +304,12 @@ export default function Home() {
 
             <div className="relative overflow-hidden rounded-[2rem] border-[7px] border-white shadow-[0_24px_70px_rgba(38,56,47,0.16)]">
               <Image
-                src="/images/wendy-banner.jpg"
+                src="/images/wendy-image.jpg"
                 alt="Wendy smiling outdoors beside the water"
                 width={2000}
                 height={700}
                 priority
-                className="h-[300px] w-full object-cover object-[50%_77%] sm:h-[360px] md:h-[440px]"
+                className="h-[300px] w-full object-cover object-[60%_9%] sm:h-[200px] md:h-[440px]"
                 sizes="(max-width: 768px) 100vw, 48vw"
               />
             </div>
